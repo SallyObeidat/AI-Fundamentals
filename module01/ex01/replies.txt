@@ -1,0 +1,75 @@
+Copy the following complete content directly into `replies.txt`:
+
+```text
+============================================================
+EMAIL 1 – TO HELENA BRANDT
+============================================================
+
+To: Helena Brandt
+Subject: AUBE Launch – Project Update and Production Quantities
+
+Dear Helena,
+
+Thank you for sharing your concerns. I understand the importance of the AUBE launch and would like to reassure you that we are actively coordinating the remaining steps.
+
+Regarding the product finish, we confirm that the range will remain in brass with a matt finish, as requested. Sofia is preparing the new matt brass renders, and Thomas is working on the three prototypes.
+
+Regarding production, Santraginus Glass has confirmed delivery of the first 1,500 globes to our Light City site in 23 days. Based on the current schedule, we plan to have the first 1,500 lamps ready for your launch, provided there are no further delays.
+
+Unfortunately, producing 2,000 lamps for the launch is not possible. We can potentially increase the total quantity to 1,800 units, with the additional 300 lamps delivered separately one week after the launch, subject to your agreement and final confirmation.
+
+Could we arrange a call within the next few days to discuss the final quantity and agree on the delivery arrangement?
+
+We remain committed to supporting a successful AUBE launch and will keep you updated on our progress.
+
+Kind regards,
+
+Project Manager
+Lumio
+
+
+============================================================
+EMAIL 2 – TO MAREK NOWAK
+============================================================
+
+To: Marek Nowak
+Subject: AUBE Project – Status Update and Recommendations
+
+Hi Marek,
+
+The product finish is confirmed as matt brass; Sofia's renders are due within 5 days and Thomas's prototypes within 10 days.
+Santraginus Glass has confirmed delivery of 1,500 globes in 23 days, but the production schedule is tight, leaving only 5 days of margin before launch.
+The client requested 2,000 units, but only 1,500 can be ready for launch; an additional 300 could be delivered one week later, subject to client approval.
+The packaging must include Bazar Betelgeuse's new logo, and the deadline and approval process still need clarification.
+I recommend calling Helena to agree on quantities and delivery, confirming the glass transport booking, and resolving the packaging requirements as soon as possible.
+
+Best regards,
+
+Project Manager
+Lumio
+
+
+============================================================
+EMAIL 3 – TO SOFIA REYES
+============================================================
+
+To: Sofia Reyes
+Subject: AUBE Packaging – New Bazar Betelgeuse Logo
+
+Hi Sofia,
+
+Thanks for offering to handle the packaging.
+
+Could you please review the new Bazar Betelgeuse brand guidelines and prepare the AUBE packaging using the client's new logo?
+
+You mentioned that you need clarification about when the packaging files are required and whether Helena must approve them before printing.
+
+I will clarify the deadline and approval process with Helena and get back to you as soon as I have confirmation.
+
+Thanks for your help!
+
+Best regards,
+
+Project Manager
+Lumio
+```

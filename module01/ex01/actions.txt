@@ -1,0 +1,16 @@
+| Action | Owner | Deadline |
+| ------ | ----- | -------- |
+| Prepare and send the 3D renders of the 3 lamps in matt brass. | Sofia Reyes | Within 5 days |
+| Produce the 3 matt brass prototypes for the client. | Thomas Petit | Within 10 days |
+| Confirm the final production quantity with the client (1,500 units for launch or 1,800 units in total, with 300 delivered after launch). | Project Manager | As soon as possible; exact deadline not specified |
+| Call Helena to discuss the production quantities and agree on the delivery arrangement, including the additional 300 units after launch. | Project Manager | Within the next few days |
+| Confirm the exact number of glass globes required (1,500 or 1,800) so the transport booking can be arranged. | Project Manager | Within 6 days |
+| Book transport for the confirmed quantity of glass globes and secure the carrier's slot. | Aiko Nguyen | Within 6 days |
+| Review the new Bazar Betelgeuse brand guidelines and prepare the AUBE packaging using the new client logo. | Sofia Reyes | Not specified; needs clarification |
+| Clarify when the packaging files are needed and whether Helena must approve them before printing. | Project Manager, with Sofia Reyes and Helena Brandt | Not specified; needs clarification |
+| Prepare a short AUBE project status update covering current progress, risks and recommendations. | Project Manager | Before the management committee meeting in 3 days at 9:00 |
+| Deliver the first 1,500 glass globes to Lumio's Light City site. | Kofi Mensah / Santraginus Glass | In 23 days |
+| Complete assembly of the 1,500 lamps after receiving the glass globes. | Thomas Petit / Production | Within 2 weeks after the glass delivery |
+| Arrange transport of the finished 1,500 lamps to Bazar Betelgeuse warehouses. | Aiko Nguyen / Logistics | Within 3 days after assembly |
+| Deliver the additional 300 glass globes, subject to the client's approval of the increased quantity. | Kofi Mensah / Santraginus Glass | One week after the first delivery |
+| Produce and arrange a separate delivery of the additional 300 lamps, subject to the client's approval. | Thomas Petit / Lumio; Aiko Nguyen / Logistics | One week after the launch |
