@@ -1,6 +1,4 @@
-Copy the following complete content directly into `replies.txt`:
 
-```text
 ============================================================
 EMAIL 1 – TO HELENA BRANDT
 ============================================================
